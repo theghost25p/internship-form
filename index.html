@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIELIT Patna — Full Stack Web Development Internship Registration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="mark">N</div>
+  <div class="titles">
+    <div class="eyebrow">National Institute of Electronics &amp; Information Technology</div>
+    <h1>NIELIT Patna</h1>
+    <div class="loc">Industrial Training &amp; Internship Cell</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Industrial Training &amp; Internship</div>
+    <h2>Full Stack Web Development<br>using PHP &amp; MySQL</h2>
+    <p>A 4-week, 40-hour hands-on internship covering HTML, CSS, JavaScript, PHP and MySQL — from your first tag to a working database-driven form. Open to Diploma, B.Sc., B.Tech and other graduates, completed or pursuing.</p>
+    <div class="badge-row">
+      <div class="badge"><span class="num">4 wks</span><span class="label">Duration</span></div>
+      <div class="badge"><span class="num">40 hrs</span><span class="label">Contact hours</span></div>
+      <div class="badge"><span class="num">₹1,983</span><span class="label">Course fee</span></div>
+      <div class="badge"><span class="num">8</span><span class="label">Modules</span></div>
+    </div>
+  </div>
+
+  <div class="ledger">
+    <h3>Module Ledger <span class="total mono">40 hrs total</span></h3>
+    <ul class="ledger-list">
+      <li><span class="mod-no">01</span><span class="mod-name">Basics of HTML</span><span class="mod-hrs">5 hrs</span></li>
+      <li><span class="mod-no">02</span><span class="mod-name">Introduction to CSS</span><span class="mod-hrs">5 hrs</span></li>
+      <li><span class="mod-no">03</span><span class="mod-name">Introduction to JavaScript</span><span class="mod-hrs">4 hrs</span></li>
+      <li><span class="mod-no">04</span><span class="mod-name">Introduction to PHP</span><span class="mod-hrs">4 hrs</span></li>
+      <li><span class="mod-no">05</span><span class="mod-name">Decisions &amp; Loops in PHP</span><span class="mod-hrs">4 hrs</span></li>
+      <li><span class="mod-no">06</span><span class="mod-name">Functions &amp; Arrays</span><span class="mod-hrs">6 hrs</span></li>
+      <li><span class="mod-no">07</span><span class="mod-name">Handling HTML Forms with PHP</span><span class="mod-hrs">5 hrs</span></li>
+      <li><span class="mod-no">08</span><span class="mod-name">Session &amp; Cookie</span><span class="mod-hrs">5 hrs</span></li>
+      <li><span class="mod-no">09</span><span class="mod-name">Database Connectivity (MySQL)</span><span class="mod-hrs">7 hrs</span></li>
+    </ul>
+    <div class="ledger-foot">
+      <span>Eligibility: Diploma / B.Sc. / B.Tech / Graduate</span>
+      <span>Mode: Offline / Online</span>
+    </div>
+  </div>
+</section>
+
+<div class="form-wrap">
+  <form id="regForm" novalidate>
+    <div class="form-head">
+      <h2>Registration Form</h2>
+      <span class="step mono">Batch 2026-07</span>
+    </div>
+
+    <!-- Personal details -->
+    <fieldset>
+      <legend>Personal Details</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="As per ID proof" required pattern="[A-Za-z .]{3,60}">
+          <span class="err-msg">Enter your full name (letters only, min 3 characters).</span>
+        </div>
+        <div class="field">
+          <label for="guardianName">Father's / Guardian's Name</label>
+          <input type="text" id="guardianName" placeholder="Full name" required pattern="[A-Za-z .]{3,60}">
+          <span class="err-msg">This field is required.</span>
+        </div>
+        <div class="field">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" required>
+          <span class="err-msg">Please select your date of birth.</span>
+        </div>
+        <div class="field">
+          <label>Gender</label>
+          <div class="radio-row">
+            <label><input type="radio" name="gender" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+          </div>
+          <span class="err-msg" id="genderErr">Please select a gender.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Contact details -->
+    <fieldset>
+      <legend>Contact Details</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required>
+          <span class="err-msg">Enter a valid email address.</span>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile Number</label>
+          <input type="tel" id="phone" placeholder="10-digit mobile number" required pattern="[6-9][0-9]{9}" maxlength="10">
+          <span class="err-msg">Enter a valid 10-digit mobile number.</span>
+        </div>
+        <div class="field full">
+          <label for="address">Address <span class="opt">(for correspondence)</span></label>
+          <textarea id="address" placeholder="House no., street, city, district, state, PIN" required></textarea>
+          <span class="err-msg">Address is required.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Academic details -->
+    <fieldset>
+      <legend>Academic Details</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="qualification">Educational Qualification</label>
+          <select id="qualification" required>
+            <option value="" disabled selected>Select qualification</option>
+            <option>Diploma (Pursuing)</option>
+            <option>Diploma (Completed)</option>
+            <option>B.Sc. (Pursuing)</option>
+            <option>B.Sc. (Completed)</option>
+            <option>B.Tech (Pursuing)</option>
+            <option>B.Tech (Completed)</option>
+            <option>Other Graduate</option>
+          </select>
+          <span class="err-msg">Please select your qualification.</span>
+        </div>
+        <div class="field">
+          <label for="institute">College / Institute Name</label>
+          <input type="text" id="institute" placeholder="e.g. Govt. Polytechnic, Patna" required>
+          <span class="err-msg">Institute name is required.</span>
+        </div>
+        <div class="field full">
+          <label for="branch">Branch / Stream <span class="opt">(optional)</span></label>
+          <input type="text" id="branch" placeholder="e.g. Computer Science Engineering">
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Course & payment -->
+    <fieldset>
+      <legend>Course &amp; Payment</legend>
+      <div class="readonly-pair" style="margin-bottom:20px;">
+        <div class="readonly-card"><div class="k">Course</div><div class="v" style="font-size:13px;">Full Stack (PHP/MySQL)</div></div>
+        <div class="readonly-card"><div class="k">Duration</div><div class="v">40 hrs</div></div>
+        <div class="readonly-card"><div class="k">Fee</div><div class="v">₹1,983</div></div>
+      </div>
+      <div class="grid">
+        <div class="field full">
+          <label>Preferred Payment Mode</label>
+          <div class="radio-row">
+            <label><input type="radio" name="payment" value="UPI" required> UPI</label>
+            <label><input type="radio" name="payment" value="Debit/Credit Card"> Debit / Credit Card</label>
+            <label><input type="radio" name="payment" value="Net Banking"> Net Banking</label>
+          </div>
+          <span class="err-msg" id="paymentErr">Please select a payment mode.</span>
+        </div>
+        <div class="field full">
+          <label>Passport-size Photo <span class="opt">(JPG/PNG, optional)</span></label>
+          <div class="upload-row">
+            <div class="photo-preview" id="photoPreview">No photo</div>
+            <button type="button" class="file-btn" onclick="document.getElementById('photoInput').click()">Choose File</button>
+            <input type="file" id="photoInput" accept="image/*">
+          </div>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="declaration">
+      <input type="checkbox" id="declare" required>
+      <label for="declare" style="font-weight:500;">I confirm that the information provided above is accurate, and I agree to abide by the rules of NIELIT Patna's Industrial Training &amp; Internship programme.</label>
+    </div>
+    <span class="err-msg" id="declareErr" style="margin-top:6px;">You must accept the declaration to proceed.</span>
+
+    <div class="submit-row">
+      <div class="fee-note">Registration fee: <span class="amt">₹1,983/-</span> &nbsp;·&nbsp; payable after form confirmation</div>
+      <button type="submit" class="submit">Submit Registration</button>
+    </div>
+
+    <div class="receipt" id="receipt">
+      <h3>✓ Registration Received</h3>
+      <div class="id mono" id="regId"></div>
+      <dl id="receiptBody"></dl>
+    </div>
+  </form>
+</div>
+
+<footer>NIELIT Patna · Industrial Training &amp; Internship Cell · This is a student project form, not an official payment gateway.</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
